@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "autorespawn",
+  "version": "${version}",
+  "name": "AutoRespawn",
+  "description": "Automatically respawns, sends /home 1, then spams chat with random messages.",
+  "authors": ["AutoRespawn"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autorespawn.mod.AutoRespawnMod"
+    ]
+  },
+  "mixins": [
+    "autorespawn.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
